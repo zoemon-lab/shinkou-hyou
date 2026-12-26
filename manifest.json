@@ -1,0 +1,27 @@
+{
+  "name": "シンコウヒョウ｜行事の進行と押し・巻きの表示",
+  "short_name": "シンコウヒョウ",
+  "description": "行事：名前・日・開始時刻・終了の予定（しめきり）。項目：名前・予定の分・担当・場所・マイクの数・BGM／音響・照明・ステージの準備・司会のことば・メモ・縮められる分（あいさつを短くする など）・固定の時刻（チャイム・給食などで動かせない）。",
+  "id": "/shinkou-hyou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0f766e",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
